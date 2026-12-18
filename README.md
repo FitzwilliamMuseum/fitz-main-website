@@ -106,3 +106,24 @@ GPL V3
 ## Contributors
 
 Daniel Pett @portableant
+
+
+## Tasks
+
+Delete this after stories section finished
+- [ ] Stories archive
+- [ ] Stories archive - header
+- [ ] Stories archive - topics filter
+- [ ] Stories archive - order??
+- [ ] Stories single
+- [ ] Stories single - banner
+- [ ] Stories single - sections
+- [ ] Stories single - button component
+- [ ] Stories single - callout component
+- [ ] Stories single - image_banner component
+- [ ] Stories single - image_carousel component
+- [ ] Stories single - image_group component
+- [ ] Stories single - image_and_text component
+- [ ] Stories single - image component
+- [ ] Stories single - text component
+- [ ] Stories single - soundcloud component

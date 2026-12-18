@@ -26,16 +26,11 @@
         @include('includes.structure.nav')
 
         <main id="site-content">
-        @if(Request::is('about-us/terms/hockney'))
-            @include('includes.structure.hockney-header')
-        @else
-            @if(!\Request::is('search*'))
-                @include('includes.structure.head')
-            @endif
-        @endif
+       
+            <!-- Update this with chosen header -->
+            @include('includes.structure.head')
+
             <div class="container mt-3 p-3">
-                @include('includes.structure.breadcrumb')
-                @yield('press-contact')
                 @yield('content')
                 @yield('group-visits')
                 @yield('adlib')

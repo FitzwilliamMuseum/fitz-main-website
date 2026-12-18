@@ -6,7 +6,6 @@
 @section('keywords', 'news,stories,museum,cambridge')
 @section('content')
     <div class="row">
-        <p>Something</p>
         @foreach($stories as $story)
             <div class="story">
                 <a href="/stories/{{ $story['slug'] }}">{{ $story['title'] }}</a>
