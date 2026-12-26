@@ -19,7 +19,7 @@
     "devDependencies": {
         "ansi-regex": "^6.2.0",
         "async": "^3.2.6",
-        "axios": "^1.11.0",
+        "axios": "^1.22.0",
         "bootstrap": "^5.3.8",
         "cross-env": "^10.0.0",
         "glob-parent": "^6.0.2",
